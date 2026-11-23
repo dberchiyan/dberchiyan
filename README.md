@@ -1,6 +1,14 @@
-# Davyd Berchiyan
+<div align="center">
 
-**Senior Full-Stack Engineer | TypeScript · React · Next.js · Node.js · Java · Spring Boot**
+<h1>Davyd Berchiyan</h1>
+
+<h3>Senior Full-Stack Engineer</h3>
+
+<p>TypeScript · React · Next.js · Node.js · Java · Spring Boot</p>
+
+<a href="https://dberchiyan.com"><img src="https://img.shields.io/badge/Website-dberchiyan.com-3a4cff?style=for-the-badge&labelColor=1b1f3b&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PHBhdGggZD0iTTIgMTJoMjAiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4=" alt="Website: dberchiyan.com"></a>
+
+</div>
 
 I build and scale SaaS platforms for insurtech, fintech and healthtech companies, where
 reliability and security matter as much as speed. Over 14 years I've worked across the
@@ -30,11 +38,13 @@ developer can pick it up.
 | Mobile | React Native (iOS and Android) |
 | DevOps | AWS, Docker, Kubernetes, GitHub Actions, CI/CD |
 
-## Open-source projects
+## Selected work
 
-[![Workus — day-to-day HR for growing teams: dashboard, employees, profile, insights, requests and calendar, in light and dark themes and on a phone](docs/workus-banner.png)](https://demo-workus.osdb.io)
+[![Workus — day-to-day HR for growing teams: dashboard, employees, profile, insights, requests and calendar, in light and dark themes and on a phone](docs/workus-banner.png)](https://workus.dberchiyan.com)
 
-**[Workus](https://github.com/dberchiyan/workus)** · [Live demo](https://demo-workus.osdb.io)
+### Workus
+
+[![Live demo: workus.dberchiyan.com](https://img.shields.io/badge/Live%20demo-workus.dberchiyan.com-3a4cff?style=for-the-badge&labelColor=1b1f3b&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PHBhdGggZD0iTTIgMTJoMjAiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4=)](https://workus.dberchiyan.com) [![Source code on GitHub](https://img.shields.io/badge/GitHub-dberchiyan%2Fworkus-24292f?style=for-the-badge&labelColor=1b1f3b&logo=github&logoColor=white)](https://github.com/dberchiyan/workus)
 
 Day-to-day HR for growing teams: employee profiles, salary reviews, time-off requests with
 approvals, a shared calendar, notifications and yearly insights. Multi-tenant from the ground up.
@@ -49,9 +59,11 @@ Try it as an owner, admin or employee — demo accounts are in the README.
 
 **Stack:** TypeScript · Node.js · NestJS · Prisma · PostgreSQL · Zod · React 19 · TanStack Query · MUI · Tailwind CSS · Astro · Docker
 
-[![CareNote AI: the recorder on a phone, the review of a self-corrected dictation with highlighted source words, and the AI quality page in dark mode](docs/carenote-banner.png)](https://carenote.osdb.io)
+[![CareNote AI: the recorder on a phone, the review of a self-corrected dictation with highlighted source words, and the AI quality page in dark mode](docs/carenote-banner.png)](https://carenote.dberchiyan.com)
 
-**[CareNote AI](https://github.com/dberchiyan/carenote-ai)** · [Live demo](https://carenote.osdb.io)
+### CareNote AI
+
+[![Live demo: carenote.dberchiyan.com](https://img.shields.io/badge/Live%20demo-carenote.dberchiyan.com-3a4cff?style=for-the-badge&labelColor=1b1f3b&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PHBhdGggZD0iTTIgMTJoMjAiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4=)](https://carenote.dberchiyan.com) [![Source code on GitHub](https://img.shields.io/badge/GitHub-dberchiyan%2Fcarenote--ai-24292f?style=for-the-badge&labelColor=1b1f3b&logo=github&logoColor=white)](https://github.com/dberchiyan/carenote-ai)
 
 Voice documentation for nurses: say the note at the bedside, review the AI draft, confirm. Vitals,
 symptoms and medications come out structured, flagged against the ward's alert rules and saved as
@@ -67,15 +79,17 @@ Try it as a nurse, charge nurse or auditor — no sign-up, the guide walks you t
 
 **Stack:** Python · FastAPI · SQLAlchemy · PostgreSQL · Claude API · Whisper · Presidio · HL7 FHIR · Next.js 16 · React 19 · TypeScript · TanStack Query · Tailwind CSS · Docker
 
-[![Keyhaven — homes to rent and to buy: the landing page, the public catalogue with filters, a listing page, the landlord dashboard in dark mode and the catalogue on a phone](docs/keyhaven-banner.jpg)](https://keyhaven.osdb.io)
+[![Keyhaven — homes to rent and to buy: the landing page, the public catalogue with filters, a listing page, the landlord dashboard in dark mode and the catalogue on a phone](docs/keyhaven-banner.jpg)](https://keyhaven.dberchiyan.com)
 
-**[Keyhaven](https://github.com/dberchiyan/keyhaven)** · [Live demo](https://keyhaven.osdb.io)
+### Keyhaven
+
+[![Live demo: keyhaven.dberchiyan.com](https://img.shields.io/badge/Live%20demo-keyhaven.dberchiyan.com-3a4cff?style=for-the-badge&labelColor=1b1f3b&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PHBhdGggZD0iTTIgMTJoMjAiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4=)](https://keyhaven.dberchiyan.com) [![Source code on GitHub](https://img.shields.io/badge/GitHub-dberchiyan%2Fkeyhaven-24292f?style=for-the-badge&labelColor=1b1f3b&logo=github&logoColor=white)](https://github.com/dberchiyan/keyhaven)
 
 Homes to rent and to buy in six US cities: a public catalogue with typo-tolerant search and shareable filters, saved homes and searches with a daily email, a listing page with photos, the price against comparable homes and similar listings. Landlords and agents list and manage; admins keep the site clean.
 
 - **Open by default** – anyone browses; an account only to save, list or manage
 - **Deny-by-default access** – declared route policies, ownership checked on every ID
-- **Reliable writes** – idempotent POSTs, optimistic locking, row locks on the photo pipeline, money as exact decimals
+- **Reliable writes** – idempotent POSTs, optimistic locking, money as exact decimals
 - **Direct uploads** – presigned S3 PUTs, type and size signed in, bytes sniffed on confirmation
 - **Fast search** – one raw SQL statement, trigram text matching, partial indexes, medians for price context
 - **Typed end to end** – generated API types, responses validated at runtime with Zod
@@ -88,4 +102,9 @@ Try it as a tenant, landlord, agent or admin — demo accounts are in the README
 
 ## Contact
 
-[Upwork](https://www.upwork.com/freelancers/~01933755263b1dc4a7)
+<p>
+  <a href="https://dberchiyan.com"><img src="https://img.shields.io/badge/Website-3a4cff?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PHBhdGggZD0iTTIgMTJoMjAiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4=&logoColor=white" alt="Website"></a>
+  <a href="https://www.upwork.com/freelancers/~01933755263b1dc4a7"><img src="https://img.shields.io/badge/Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"></a>
+  <a href="https://www.linkedin.com/in/dberchiyan/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/dberchiyan"><img src="https://img.shields.io/badge/GitHub-24292f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
