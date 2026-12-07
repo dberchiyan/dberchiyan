@@ -59,25 +59,25 @@ Try it as an owner, admin or employee — demo accounts are in the README.
 
 **Stack:** TypeScript · Node.js · NestJS · Prisma · PostgreSQL · Zod · React 19 · TanStack Query · MUI · Tailwind CSS · Astro · Docker
 
-[![CareNote AI: the recorder on a phone, the review of a self-corrected dictation with highlighted source words, and the AI quality page in dark mode](docs/carenote-banner.png)](https://carenote.dberchiyan.com)
+[![Teamloop — teams, products, and boards: studio overview, 5-stage Kanban board, products portfolio in dark mode, and mobile view](docs/teamloop-banner.png)](https://teamloop.dberchiyan.com)
 
-### CareNote AI
+### Teamloop
 
-[![Live demo: carenote.dberchiyan.com](https://img.shields.io/badge/Live%20demo-carenote.dberchiyan.com-3a4cff?style=for-the-badge&labelColor=1b1f3b&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PHBhdGggZD0iTTIgMTJoMjAiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4=)](https://carenote.dberchiyan.com) [![Source code on GitHub](https://img.shields.io/badge/GitHub-dberchiyan%2Fcarenote--ai-24292f?style=for-the-badge&labelColor=1b1f3b&logo=github&logoColor=white)](https://github.com/dberchiyan/carenote-ai)
+[![Live demo: teamloop.dberchiyan.com](https://img.shields.io/badge/Live%20demo-teamloop.dberchiyan.com-3a4cff?style=for-the-badge&labelColor=1b1f3b&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PHBhdGggZD0iTTIgMTJoMjAiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4=)](https://teamloop.dberchiyan.com) [![Source code on GitHub](https://img.shields.io/badge/GitHub-dberchiyan%2Fteamloop-24292f?style=for-the-badge&labelColor=1b1f3b&logo=github&logoColor=white)](https://github.com/dberchiyan/teamloop)
 
-Voice documentation for nurses: say the note at the bedside, review the AI draft, confirm. Vitals,
-symptoms and medications come out structured, flagged against the ward's alert rules and saved as
-HL7 FHIR R4. The AI never writes to the record; the nurse confirms every value.
+Teams, products, and task boards for delivery studios: dedicated product pods with project managers,
+full-stack developers and QA, 5-stage Kanban boards with an accessible list view, a detached task
+inspector and a ⌘K command palette. Multi-tenant from the ground up.
 
-- **Privacy first** – patients matched locally, names redacted before any LLM call
-- **Grounded AI** – strict output schema, every value linked to the words it came from
-- **Measured, not guessed** – held-out evals, nurse corrections become new test cases
-- **Clinical safety** – role and ward checks, append-only audit log, validated FHIR
-- **Polished UI** – mobile-first, light and dark themes, an in-app guide for each role
+- **Tenant isolation** – Postgres RLS on every table, composite keys, scoped policies
+- **Role-based access** – PMs manage teams and products; any member works the board
+- **Reliable writes** – revocable sessions, CSRF, atomic keys and optimistic locking
+- **Typed end to end** – shared Zod contracts, OpenAPI 3.1 and generated API client
+- **Polished UI** – light and dark themes, spring motion and mobile tab bar
 
-Try it as a nurse, charge nurse or auditor — no sign-up, the guide walks you through.
+Try it as a project manager, developer or QA — demo accounts are in the README.
 
-**Stack:** Python · FastAPI · SQLAlchemy · PostgreSQL · Claude API · Whisper · Presidio · HL7 FHIR · Next.js 16 · React 19 · TypeScript · TanStack Query · Tailwind CSS · Docker
+**Stack:** TypeScript · Node.js · Hono · Drizzle ORM · PostgreSQL · Zod · React 19 · TanStack Query · Radix UI · Tailwind CSS · Motion · Playwright · Docker
 
 [![Keyhaven — homes to rent and to buy: the landing page, the public catalogue with filters, a listing page, the landlord dashboard in dark mode and the catalogue on a phone](docs/keyhaven-banner.jpg)](https://keyhaven.dberchiyan.com)
 
@@ -99,6 +99,26 @@ Homes to rent and to buy in six US cities: a public catalogue with typo-tolerant
 Try it as a tenant, landlord, agent or admin — demo accounts are in the README.
 
 **Stack:** TypeScript · Node.js · NestJS · Prisma · PostgreSQL · Zod · React 19 · TanStack Query · MUI · Tailwind CSS · Astro · RustFS (S3) · Docker
+
+[![CareNote AI: the recorder on a phone, the review of a self-corrected dictation with highlighted source words, and the AI quality page in dark mode](docs/carenote-banner.png)](https://carenote.dberchiyan.com)
+
+### CareNote AI
+
+[![Live demo: carenote.dberchiyan.com](https://img.shields.io/badge/Live%20demo-carenote.dberchiyan.com-3a4cff?style=for-the-badge&labelColor=1b1f3b&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PHBhdGggZD0iTTIgMTJoMjAiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4=)](https://carenote.dberchiyan.com) [![Source code on GitHub](https://img.shields.io/badge/GitHub-dberchiyan%2Fcarenote--ai-24292f?style=for-the-badge&labelColor=1b1f3b&logo=github&logoColor=white)](https://github.com/dberchiyan/carenote-ai)
+
+Voice documentation for nurses: say the note at the bedside, review the AI draft, confirm. Vitals,
+symptoms and medications come out structured, flagged against the ward's alert rules and saved as
+HL7 FHIR R4. The AI never writes to the record; the nurse confirms every value.
+
+- **Privacy first** – patients matched locally, names redacted before any LLM call
+- **Grounded AI** – strict output schema, every value linked to the words it came from
+- **Measured, not guessed** – held-out evals, nurse corrections become new test cases
+- **Clinical safety** – role and ward checks, append-only audit log, validated FHIR
+- **Polished UI** – mobile-first, light and dark themes, an in-app guide for each role
+
+Try it as a nurse, charge nurse or auditor — no sign-up, the guide walks you through.
+
+**Stack:** Python · FastAPI · SQLAlchemy · PostgreSQL · Claude API · Whisper · Presidio · HL7 FHIR · Next.js 16 · React 19 · TypeScript · TanStack Query · Tailwind CSS · Docker
 
 ## Contact
 
